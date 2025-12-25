@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Weather & Travel Conditions</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef2f6;
+}
+
+header {
+  background-color: #1e4b7c;
+  color: white;
+  padding: 24px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 15px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  display: flex;
+  gap: 20px;
+}
+
+section {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.content {
+  flex: 2;
+}
+
+.sidebar {
+  flex: 1;
+}
+
+h2 {
+  color: #1e4b7c;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Local Weather & Travel Conditions</h1>
+  <p>Regional Weather Trends and Road Condition Information</p>
+</header>
+
+<main>
+  <section class="content">
+    <h2>Weather Overview</h2>
+    <p>
+      Morning hours may bring periods of rain or mixed precipitation across the area.
+      Temperatures are expected to gradually rise through late morning and early afternoon,
+      allowing conditions to steadily improve as the day continues.
+    </p>
+
+    <h2>Road & Travel Conditions</h2>
+    <p>
+      During winter weather events, road maintenance crews routinely monitor conditions
+      and address slick areas as needed. Drivers may encounter reduced traction early,
+      with improved roadway conditions expected later in the day as temperatures rise.
+    </p>
+
+    <h2>Travel Guidance</h2>
+    <p>
+      Motorists are encouraged to allow additional travel time during morning hours and
+      remain alert for changing road conditions. Afternoon and evening travel is expected
+      to be smoother as conditions stabilize.
+    </p>
+  </section>
+
+  <section class="sidebar">
+    <h2>Hourly Conditions</h2>
+    <ul>
+      <li>6 AM – Near freezing, mixed precipitation</li>
+      <li>9 AM – Slowly rising temperatures</li>
+      <li>12 PM – Rain possible, warming trend</li>
+      <li>3 PM – Precipitation decreasing</li>
+      <li>6 PM – Mostly dry conditions</li>
+      <li>9 PM – Cooler, calm weather</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  Local Weather & Travel Conditions Page • Informational Use
+</footer>
+
+</body>
+</html>Jv
